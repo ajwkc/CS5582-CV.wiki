@@ -2,14 +2,33 @@
 
 In this problem, I will create HSV histograms from images in the CIFAR-10 dataset. I use the following modules: `csv` to read the image labels, `cv2` (OpenCV) for image processing, `scipy` for nearest-neighbor searching and Kullback-Leibler divergence, `numpy` for handling arrays and `matplotlib` for data visualizations.
 
+![Modules](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/102.png)
+
 At the start of the script, 100 images from each of the 10 labels are processed and converted from BRG (OpenCV's default color space, for dated reasons) to HSV.
+
+![Open the csv](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/101.png)
 
 The first function is `get_hist`, which takes in an image and returns a 14-bin histogram. The histogram contains 8 bins for hue value pixel counts, 4 bins for saturation, and 2 bins for value. These three individual arrays are concatenated and flattened to form a single vector.
 
+![get_hist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/107.png)
+
 `plot_hist` simply plots a bar graph of an images histogram and its 14 bins.
+
+![plot_hist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/103.png)
 
 `get_dist` calculates both the Euclidian distance separating two image vectors, and their Kullback-Leibler divergence. KL divergence essentially determines how much the histograms, when interpreted as probability distributions, overlap.
 
+![get_dist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/104.png)
+
 `nearest_match` determines the image whose histogram vector is nearest to the input image. Instead of employing brute force, checking each distance manually, the function makes use of a k-d tree and queries the tree for the image's nearest neighbor.
 
+![nearest_match](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/106.png)
+
 `ten_matches` finds the 10 nearest neighbors of a sample image, and displays the images in a grid.
+
+![ten_matches](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/105.png)
+
+Here is a histogram bar graph produced after calling `plot_hist` using 55.png from the CIFAR dataset. The hue, saturation, and value bins are indicated on the x-axis.
+
+![55 hist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/101.png)
+
