@@ -4,9 +4,6 @@ In this problem, I will create HSV histograms from images in the CIFAR-10 datase
 
 ![Modules](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/102.png)
 
-At the start of the script, 100 images from each of the 10 labels are processed and converted from BRG (OpenCV's default color space, for dated reasons) to HSV.
-
-![Open the csv](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/101.png)
 
 The first function is `get_hist`, which takes in an image and returns a 14-bin histogram. The histogram contains 8 bins for hue value pixel counts, 4 bins for saturation, and 2 bins for value. These three individual arrays are concatenated and flattened to form a single vector.
 
@@ -30,5 +27,18 @@ The first function is `get_hist`, which takes in an image and returns a 14-bin h
 
 Here is a histogram bar graph produced after calling `plot_hist` using 55.png from the CIFAR dataset. The hue, saturation, and value bins are indicated on the x-axis.
 
-![55 hist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/101.png)
+![55 hist](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/108.png)
+
+When `get_dist` is called on images 15.png and 60.png, the output is shown:
+
+![get_hist output](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/109.png)
+
+At the start of the script, 100 images from each of the 10 labels are extracted from the dataset, and their paths are put into a list. Then, each image is processed and converted from BRG (OpenCV's default color space, for dated reasons) to HSV. The result is a list of image vectors with their accompanying label.
+
+In addition, a "vector average" is calculated, in which all of the histograms of a particular label are averaged together.
+
+![Open the csv](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/101.png)
+
+![Vector lists](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/110.png)
+
 
