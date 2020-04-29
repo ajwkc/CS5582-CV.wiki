@@ -44,3 +44,11 @@ In addition, a "vector average" is calculated, in which all of the histograms of
 Here is the output of calling `ten_matches` on 107.png. The entire vector list, not the averages, is queried as a kd-tree and the 10 nearest neighbors are displayed.
 
 ![10 matches](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/111.png)
+
+# Problem 2: Homography
+
+In computer vision, homography is a perspective transformation, or viewing a subject from more than one viewpoint. Mathematically, every point of an image is mapped to another point through a homographic transformation.
+
+Here we will compute the homographic transformation from one image of a textbook to another. Specifically, we will first compute SIFT points for both images, find matching pairs of points, and calculate the eight necessary parameters of the homography matrix H.
+
+The modules necessary for computing homography are `cv2`, `numpy` and `matplotlib`. In the script, both images are read and converted to grayscale. Our SIFT object is created, the images are passed in, and in return we receive their keypoints and their 128-dimension descriptor vectors.
