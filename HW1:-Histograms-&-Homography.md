@@ -41,4 +41,6 @@ In addition, a "vector average" is calculated, in which all of the histograms of
 
 ![Vector lists](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/110.png)
 
+Here is the output of calling `ten_matches` on 107.png. The entire vector list, not the averages, is queried as a kd-tree and the 10 nearest neighbors are displayed.
 
+![10 matches](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/111.png)
