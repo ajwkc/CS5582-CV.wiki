@@ -1,6 +1,6 @@
 # Problem 1: Histograms
 
-[https://github.com/ajwkc/CS5582-CV/blob/master/HW1/main01.py](main01.py)
+[main01.py](https://github.com/ajwkc/CS5582-CV/blob/master/HW1/main01.py)
 
 In this problem, I will create HSV histograms from images in the CIFAR-10 dataset. I use the following modules: `csv` to read the image labels, `cv2` (OpenCV) for image processing, `scipy` for nearest-neighbor searching and Kullback-Leibler divergence, `numpy` for handling arrays and `matplotlib` for data visualizations.
 
@@ -49,7 +49,7 @@ Here is the output of calling `ten_matches` on 107.png. The entire vector list, 
 
 # Problem 2: Homography
 
-[https://github.com/ajwkc/CS5582-CV/blob/master/HW1/main02.py](main02.py)
+[main02.py](https://github.com/ajwkc/CS5582-CV/blob/master/HW1/main02.py)
 
 In computer vision, homography is a perspective transformation, or viewing a subject from more than one viewpoint. Mathematically, every point of an image is mapped to another point through a homographic transformation.
 
