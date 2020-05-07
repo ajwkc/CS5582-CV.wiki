@@ -52,3 +52,19 @@ In computer vision, homography is a perspective transformation, or viewing a sub
 Here we will compute the homographic transformation from one image of a textbook to another. Specifically, we will first compute SIFT points for both images, find matching pairs of points, and calculate the eight necessary parameters of the homography matrix H.
 
 The modules necessary for computing homography are `cv2`, `numpy` and `matplotlib`. In the script, both images are read and converted to grayscale. Our SIFT object is created, the images are passed in, and in return we receive their keypoints and their 128-dimension descriptor vectors.
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/112.png)
+
+Here we are loading the two images to compare. We initiate the SIFT detector, and obtain the keypoints and descriptions from both images. We also initiate a kd-tree to go through our points and select the best matches.
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/113.png)
+
+Next we use the valid points to match them together and calculate the homographic transformation from one photo to the other.
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/114.png)
+
+Finally, we display the images side by side, as well as the corresponding pairs of SIFT points.
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/115.png)
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/116.png)
