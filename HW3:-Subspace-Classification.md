@@ -1,1 +1,1 @@
-.
+In this assignment we will use facial image data to produce Eigenface, Fisherface and Laplacianface visualizations. We will supplement the face dataset with ten images of actor Owen Wilson
