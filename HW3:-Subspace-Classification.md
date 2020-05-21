@@ -11,3 +11,7 @@ Linear discriminant analysis, on the other hand, uses the data's labels to reduc
 ## Preprocess the images
 
 First we need to preprocess the ten new images for our dataset. In the code below, we scan through the new 10 images to add to our dataset, convert them to greyscale, resize them, and normalize their dynamic range as floats between [0,1].
+
+![](https://github.com/ajwkc/CS5582-CV/blob/master/wiki/301.png)
+
+The Eigenface model is in line with PCA, trying to maximize the variance between each face in the set. But the Fisherface model seeks to put maximum variance between the face classes themselves.
